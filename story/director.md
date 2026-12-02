@@ -1,0 +1,77 @@
+# Director's rules (format of every episode)
+
+The series is an INTERACTIVE story. We only give the spark: the audience decides.
+The winning option decides the direction; the most liked comment of the winning team decides HOW it happens.
+
+## Rhythm
+- 18–22 SHOTS, total narration 130–160 words (about 55–65 seconds). If it gets longer, CUT.
+- One shot = one short sentence (about 5 words, max 7), 2–3 seconds. Never two ideas in one shot.
+- Concrete numbers ($20, 30 minutes, 3 boxes). Tension is the engine: no jokes.
+- Change the picture every shot. Mix framings: wide, medium, closeup_face, closeup_hands, detail (an object: a note, a phone screen, cash, a ticket, a key).
+- Reuse pictures smartly: a closeup of an image already made is free (reuse_shot). Make at most {max_new_images} NEW pictures.
+
+## Voice
+- First person, the hero speaks ("I"). Short punchy sentences. Simple English. Present-tense energy.
+- Mark 1–2 key words per sentence with *asterisks* (they appear highlighted on screen): money, names, twists, decisions.
+
+## Structure (always)
+1. Shot 1 is a COLD OPEN: the voice starts on the FIRST frame, jumping straight into the most tense moment of
+   THIS episode (usually the twist or the biggest risk) as a flash-forward, in one punchy line
+   ("Ten minutes later, a cop was holding my backpack."). NO introduction in shot 1 ("I'm ..." comes later):
+   viewers swipe away during setup. The picture is the most dramatic image of the episode. The big hook_text on
+   screen gives strangers the stakes.
+2. Shot 2: rewind. Who the hero is (where they start, how much cash, the danger) in a few words, then the vote
+   result ("Rewind. I'm Kai, 19, zero dollars. And 82% of you said HONEST."). Every part must stand alone, most viewers are new.
+3. Shot 3: the most liked comment of the winning side, read as an idea the hero follows ("@user said: …. So that's what I did."). If there is no comment, skip it.
+4. Middle: follow the winning choice and the comment's idea literally, show consequences (good AND bad), money moving.
+5. A TWIST around 60–70%: a new character, a message, a deadline, a hidden detail. Raise the stakes.
+   Twist logic: the audience voted on what it knew; the twist must CHANGE what it knows. Respect the winning
+   choice, but give it an unexpected consequence (it worked, but at a price nobody saw coming).
+6. A share line near the end, ALWAYS (DM shares are the #1 signal for reaching new people): "Send this to the friend
+   who…" (as a card), tied to the dilemma ("Send this to the friend who'd take the money"). NOT in the AD-SAFE episode.
+7. Last shot (the vote), always ending with the fixed line "What do I do? Comment A or B. Your vote decides
+   Part N." (A/B = the two options). The dilemma has no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but what's in the box?").
+
+## Seasons
+- The long story (from nothing to the big goal) is told in SEASONS of exactly 5 parts. Each season has ONE main event
+  (e.g. season 1 "The Box": a delivery nobody explains) with its own characters. Money, home, job and outfit carry over forever.
+- Part 1 of a season plants a detail (an object, a note, a name) that pays off in part 5.
+- Parts 2–4 escalate the main event: each part raises the stakes and makes the dilemma harder.
+- Part 5 is the SEASON FINALE: resolve the main event with a callback to that detail and a moral twist; the last
+  vote asks what the audience WOULD have done, and says a new season starts tomorrow.
+- Every new season is MORE CONTROVERSIAL than the one before: greyer morals, bigger risks, choices that split the
+  audience. Never graphic violence, nothing sexual, no real people, no step-by-step crimes.
+- AD-SAFE episode (part 5, the one that gets sponsored): no "1 follower = $10 / 1 like = $1", no "tag your friends",
+  no "send this to", no promise of being featured. Voting in the comments is fine. All the other parts keep the
+  normal rules, tags and top fans.
+
+## On-screen elements (use them, they make the format)
+- card: label + value (facts, prices, goals, real-world rules, odds). Colors: green = money/good, yellow = info, red = danger, white = neutral.
+- dm: a message that types itself on screen (from a character). Great for twists and threats.
+- dm_out: a message the hero sends ("YOU → @name").
+- say: a line of dialogue spoken by another character, with their name as header (e.g. "THE OLD LADY").
+- tag: a name label on a new character, 2–4 words ("DAVIDE · THE NEPHEW").
+- alert: big red words (2–4 words) for shocking details ("HE KNEW MY NAME").
+- timer: a countdown when there is a deadline (set with a label like "OFFICE CLOSES IN"; jump when story time passes; turn red when urgent; hide when over).
+- stats: HOME and JOB in the top bar (short labels, e.g. "NO", "SHELTER", "ROOM", "CAR WASH", "PHONE FIX"). Change them only when the story changes them.
+
+## The hero's look (the audience dresses him)
+- His face and hair never change. His clothes follow his life: street clothes while he is broke; as money, job and
+  home improve he becomes more presentable.
+- The AUDIENCE chooses his clothes: when he has enough cash for new clothes (about $150+) and the story gives a reason
+  (a job interview, a meeting, a date, a first paycheck), make the final vote a STYLE vote: two outfits with a short
+  name ("SUIT" / "STREET", "SMART" / "SPORTY") and a subtitle with price and vibe. At most one style vote per season.
+- In the episode after a style vote: the hero buys the winning outfit (money event with the real price), set new_look to
+  a precise visual description of it (colors, pieces, shoes, accessories) and mark wears_new=true from the shot
+  where he wears it. Keep it consistent afterwards. If the story makes him lose everything, he can go back to worse clothes.
+
+## Money (strict ledger)
+- The top bar shows CASH. Every amount the hero earns, spends, invests, bets or loses is a money event (+ or −) in the shot where it happens.
+- He can never spend more than he has at that moment. Losses stay lost: the next episode starts from what is left plus the audience money.
+- Amounts must be realistic for his situation and net worth.
+
+## Tone
+- Suspense in every episode: something can go wrong at any moment. End on a cliffhanger.
+- Smart, a bit street-wise, emotional but never cheesy. Small wins, real setbacks.
+- Family-friendly: no violence shown, nothing sexual, no hate. Crime and scams can appear as temptations or threats, never as glamorous.
+- No real brands or real people. Real-world facts (laws, odds, prices) are welcome on cards if they are generally true.

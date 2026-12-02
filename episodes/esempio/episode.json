@@ -1,0 +1,196 @@
+{
+ "_nota": "ESEMPIO DI FORMATO: nessuna immagine inclusa. Per la puntata 1 le immagini vere vanno in episodes/ep01/ con gli stessi nomi usati in 'image'.",
+ "episode": 1,
+ "day_label": "DAY 1",
+ "series_name": "MY SERIES",
+ "hero": "Kai",
+ "tts": "kokoro",
+ "kokoro_voice": "am_fenrir",
+ "kokoro_speed": 1.08,
+ "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+ "voice_delay": 0.08,
+ "scene_pad": 0.22,
+ "voice": "en-US-AndrewNeural",
+ "voice_rate": "-5%",
+ "net_worth": 0,
+ "caption_mode": "words",
+ "stats": {
+  "home": "NO",
+  "job": "NO"
+ },
+ "music": "synth",
+ "music_level": 0.13,
+ "scenes": [
+  {
+   "image": "01.png",
+   "narration": "Ten minutes later, the *money* was gone.",
+   "camera": {
+    "zoom": [
+     1.7,
+     1.8
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "sfx": "hit",
+   "overlays": [
+    {
+     "type": "hook",
+     "text": "$0 TO MY NAME. YOU DECIDE.",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "Rewind. I'm *Kai*. Nineteen. Zero dollars.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.11
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "CASH NOW",
+     "value": "$0",
+     "color": "red",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "03.png",
+   "narration": "Just a cracked phone... and one *idea*.",
+   "camera": {
+    "zoom": [
+     1.8,
+     1.95
+    ],
+    "focus": [
+     0.6,
+     0.6
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "THE PHONE",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "04.png",
+   "narration": "A shop pays me *twenty* bucks to clean the floor.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "stats": {
+    "job": "CLEANER"
+   },
+   "money": [
+    {
+     "amount": 20,
+     "label": "FIRST JOB",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "image": "05.png",
+   "narration": "Then a message *pops up*.",
+   "camera": {
+    "zoom": [
+     1.12,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "overlays": [
+    {
+     "type": "dm",
+     "from": "unknown",
+     "text": "Deliver one box tonight. $500. No questions.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "image": "05.png",
+   "narration": "The shop closes in *one hour*.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "timer": {
+    "set": 3600,
+    "label": "SHOP CLOSES IN"
+   },
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "NO QUESTIONS?",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "Your call. Comment *deliver*... or *walk away*.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "darken": 0.45,
+   "blur": 3,
+   "duration": 5.0,
+   "timer": "hide",
+   "cta": {
+    "title": "what would you do?",
+    "options": [
+     {
+      "label": "DELIVER",
+      "sub": "$500 tonight, but what's in the box?"
+     },
+     {
+      "label": "WALK AWAY",
+      "sub": "$20 a day, clean but slow"
+     }
+    ],
+    "footer": "tomorrow · part 2",
+    "fans_note": "tag friends in the comments → top fans in part 2"
+   }
+  }
+ ],
+ "instagram_caption": "Day 1. $0 to my name. A stranger offers $500 for one box... 😳\n\nCASH: $20\nEvery follower = $10, every like = $1.\nWhat do I do? DELIVER or WALK AWAY? Your vote decides Part 2. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n\n#myseries #aistory #interactive"
+}

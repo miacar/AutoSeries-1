@@ -1,0 +1,75 @@
+{
+  "series": {
+    "name": "MY SERIES",
+    "hero": "Kai",
+    "hashtag": "#myseries"
+  },
+  "instagram": {
+    "username": "IL_TUO_ACCOUNT",
+    "user_id": "ID_1784_DEL_TUO_ACCOUNT",
+    "api_host": "https://graph.facebook.com",
+    "api_version": "v26.0"
+  },
+  "openai": {
+    "text_model": "gpt-6-luna",
+    "vision_model": "gpt-6-luna",
+    "image_model": "gpt-image-2.5-sunburst",
+    "image_quality": "medium",
+    "image_size": "1024x1536"
+  },
+  "auto_publish": true,
+  "ai_label": true,
+  "money": {
+    "per_follower": 10,
+    "per_like": 1,
+    "followers_at_start": 0
+  },
+  "rewards": {
+    "top_n": 3,
+    "points_per_friend_tagged": 2,
+    "max_friends_counted": 10,
+    "points_for_vote": 1,
+    "points_per_comment_like": 1,
+    "max_comment_like_points": 10,
+    "blocked_users": [],
+    "blocked_words": [
+      "porn",
+      "sex",
+      "nazi",
+      "kill"
+    ]
+  },
+  "episode": {
+    "shots": 20,
+    "words": 150,
+    "max_new_images": 14,
+    "footer": "TOMORROW · PART {next}",
+    "arc_min": 3,
+    "arc_max": 5,
+    "finale_footer": "A NEW SEASON STARTS TOMORROW",
+    "season_length": 5,
+    "ad_safe_part": 5
+  },
+  "character_refs": [],
+  "voice": {
+    "tts": "kokoro",
+    "kokoro_voice": "am_fenrir",
+    "kokoro_speed": 1.08,
+    "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+    "voice_delay": 0.08,
+    "scene_pad": 0.22
+  },
+  "next_episode_note": "",
+  "min_hours_between_episodes": 20,
+  "publish_time_utc": "23:45",
+  "require_review": true,
+  "counter": {
+    "label": "CASH",
+    "prefix": "$",
+    "suffix": "",
+    "suffix_one": "",
+    "unit_name": "dollars",
+    "coin": "$",
+    "meaning": "real money the hero can earn, spend, invest or lose; the audience bonus is support from fans"
+  }
+}
