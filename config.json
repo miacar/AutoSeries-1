@@ -1,11 +1,11 @@
 {
   "series": {
-    "name": "MY SERIES",
-    "hero": "Kai",
-    "hashtag": "#myseries"
+    "name": "SURVIVITAL",
+    "hero": "Mila",
+    "hashtag": "#survivital"
   },
   "instagram": {
-    "username": "IL_TUO_ACCOUNT",
+    "username": "survivital",
     "user_id": "ID_1784_DEL_TUO_ACCOUNT",
     "api_host": "https://graph.facebook.com",
     "api_version": "v26.0"
@@ -20,8 +20,8 @@
   "auto_publish": true,
   "ai_label": true,
   "money": {
-    "per_follower": 10,
-    "per_like": 1,
+    "per_follower": 0,
+    "per_like": 0,
     "followers_at_start": 0
   },
   "rewards": {
@@ -53,9 +53,9 @@
   "character_refs": [],
   "voice": {
     "tts": "kokoro",
-    "kokoro_voice": "am_fenrir",
-    "kokoro_speed": 1.08,
-    "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+    "kokoro_voice": "af_heart",
+    "kokoro_speed": 1.05,
+    "voice_fx": "",
     "voice_delay": 0.08,
     "scene_pad": 0.22
   },
@@ -64,12 +64,12 @@
   "publish_time_utc": "23:45",
   "require_review": true,
   "counter": {
-    "label": "CASH",
-    "prefix": "$",
-    "suffix": "",
-    "suffix_one": "",
-    "unit_name": "dollars",
-    "coin": "$",
-    "meaning": "real money the hero can earn, spend, invest or lose; the audience bonus is support from fans"
+    "label": "BATTERY",
+    "prefix": "",
+    "suffix": "%",
+    "suffix_one": "%",
+    "unit_name": "percent of phone battery",
+    "coin": "⚡",
+    "meaning": "Mila's phone battery: her lifeline for calls, alerts, flashlight and map. It drops when she uses the phone and rises only if she finds power (car charger, generator, power bank, hand-crank radio). Each season the bible sets what the counter measures."
   }
 }
