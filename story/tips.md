@@ -3,8 +3,8 @@
 Rules for the script writer:
 - Each episode uses ONE tip from this list that fits the scene. Do not invent tips, numbers or medical advice.
 - Prefer a tip not used in recent episodes (check the summaries).
-- Say it in Mila's voice or through another character, never as a lecture. Keep the meaning exact.
-- If Mila does the wrong thing, show that it was wrong and, by the next episode, what the right move was.
+- Say it in Maggie's voice or through another character, never as a lecture. Keep the meaning exact.
+- If Maggie does the wrong thing, show that it was wrong and, by the next episode, what the right move was.
 
 ## Floods (source: Ready.gov / National Weather Service)
 - F1. Turn Around, Don't Drown: never walk, swim or drive through flood water.
