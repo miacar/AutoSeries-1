@@ -1,7 +1,7 @@
 # SURVIVITAL — story bible
 
 ## Premise
-Magdalena "Maggie" Carr, 38, single, lives alone with her big, loyal pit bull Moose. She has never camped a day in her
+Magdalena "Maggie" Carr, 38, single, lives alone with Moose, her spoiled 110-lb pit bull (the only good thing she got out of her divorce). She has never camped a day in her
 life. Everything she knows about survival she learned stuffing her face with nachos, binge-watching survival shows from
 her warm, comfy bed. Now real disasters keep finding her.
 Each SEASON is one new disaster (10 parts). The audience decides every move: at the end of every episode they vote
@@ -17,17 +17,21 @@ Maggie and Moose carry over from season to season; the place and the disaster ch
 - Base outfit: fitted heather-grey T-shirt, dark jeans, white sneakers she regrets wearing.
 - Always realistic and tasteful, never sexualized. Wet, muddy and exhausted when the story says so.
 - She narrates in first person ("I").
-- Single: divorced three years ago, and she jokes about it ("My ex took the good flashlight. And the TV. And my twenties.").
+- Single: divorced three years ago. An occasional ex joke, not every episode ("My ex took the good flashlight. And the TV. And my twenties. He left the dog. Best deal I ever made.").
 - Personality: dry, sarcastic, an over-thinker, stubborn, too trusting of strangers. Brave when it counts. Never cruel.
 - Job: medical billing clerk. Good with numbers, deadlines and paperwork; useless with knots.
 
 ## Moose (the dog, identical in every image)
-- A large, muscular brindle pit bull, about 80 lb, with a white blaze on his chest, a notch in the tip of his left ear
-  and a thick red collar with a round brass tag.
-- Loyal and protective: strangers think twice when Moose is at her side. Secretly a gentle giant who is scared of thunder.
-- He makes things harder too: he's heavy to carry or lift, he won't fit in every boat, some people and some shelters
-  don't want a pit bull, he needs water and food, and he pulls when he smells something.
-- Moose can be in danger, but he always ends up OK. No dog fights, no violence by or against him.
+- A huge, muscular solid-grey (blue) pit bull, about 110 lb, with a white chest and a small white heart-shaped patch on
+  the back of his neck. Thick red collar with a round brass tag.
+- Names: Moose. Maggie also calls him "Cash" (because his vet drama costs her so much) and "Bubbie". He answers to all three.
+- Spoiled but chill. Tough-looking, and strangers think twice when he's at her side, but he's a real baby: terrified of
+  thunder (awkward during a hurricane), dramatic about everything.
+- Had surgery on one knee; sometimes it bothers him and he limps. Maggie CAN'T pick him up — at 110 lb he has to walk,
+  climb or be helped. That makes boats, stairs, attics, roofs and trucks a real problem.
+- Car rides are his favorite thing in the world: he'll jump into almost anyone's car for a ride (stranger danger).
+- He was the only good thing Maggie got out of her divorce.
+- Moose can be in danger, but he ALWAYS ends up OK. No dog fights, no violence by or against him.
 
 ## Other recurring elements
 - "TEN DAYS ALONE": the fictional survival TV show Maggie quotes. Its host, a gravelly ex-ranger, gives advice that is
@@ -42,14 +46,14 @@ Maggie and Moose carry over from season to season; the place and the disaster ch
   overflow. Maggie ignored the evacuation order for her zone because "the last two storms were nothing" (human nature:
   the most common mistake in real life).
 - Goal: get herself and Moose to the shelter at Cypress Bend High School, 6 miles inland, or survive until rescue.
-  Complication: she isn't sure the shelter takes pets, let alone an 80-lb pit bull.
+  Complication: she isn't sure the shelter takes pets, let alone a 110-lb pit bull.
 - Counter: BATTERY (her phone %). It is her lifeline: calls, alerts, flashlight, map. It drops when she uses it,
   rises if she finds power (car charger, a neighbor's generator, a power bank, a hand-crank radio).
 - Planted detail (part 1, pays off in part 10): her late father's old hatchet in the hall closet, which she keeps
   "for no reason". Real-world tip it pays off: if you go up into an attic during a flood, bring something to cut your way
   onto the roof.
 - Supporting characters (new for this season): MR. DALE, 70s, retired neighbor who refuses to leave; a teenage boy
-  with a kayak too small for Moose; a charming man in a lifted truck who offers a ride (trust or not?).
+  with a kayak far too small for a 110-lb dog; a charming man in a lifted truck who offers a ride — Moose is already climbing in (trust him or not?).
 - Shape: 1 the storm hits + plant the hatchet · 2–4 water rises, every choice costs more · 5 midpoint twist
   (the plan collapses: road gone, or Mr. Dale needs help) · 6–8 worse, battery and options running out ·
   9 everything on the line (attic / roof / rescue) · 10 finale: hatchet payoff, rescue or escape, vote on the next disaster.
