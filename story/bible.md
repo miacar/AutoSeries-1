@@ -26,7 +26,8 @@ Maggie and Moose carry over from season to season; the place and the disaster ch
   the back of his neck. Thick red collar with a round brass tag.
 - Names: Moose. Maggie also calls him "Cash" (because his vet drama costs her so much) and "Bubbie". He answers to all three.
 - Spoiled but chill. Tough-looking, and strangers think twice when he's at her side, but he's a real baby: terrified of
-  thunder (awkward during a hurricane), dramatic about everything.
+  thunder (awkward during a hurricane), dramatic about everything. He HATES water: puddles, baths, rain, all of it
+  (very awkward during a flood). Getting him to wade, swim or step into a boat is a battle every time.
 - Had surgery on one knee; sometimes it bothers him and he limps. Maggie CAN'T pick him up — at 110 lb he has to walk,
   climb or be helped. That makes boats, stairs, attics, roofs and trucks a real problem.
 - Car rides are his favorite thing in the world: he'll jump into almost anyone's car for a ride (stranger danger).
