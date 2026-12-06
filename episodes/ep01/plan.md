@@ -7,7 +7,7 @@ Day label: HOUR 1 · Counter: BATTERY 41% · Tip: F9 (evacuate when told to) · 
 |---|---|---|
 | 1 | 01 | By midnight, the water was coming under my door. |
 | 2 | 02 | Rewind. I'm Maggie. Thirty-eight. Divorced. Zero survival skills. |
-| 3 | 02 (zoom on dog) | And this is Moose. Also Cash. Also Bubbie. A hundred and ten pounds of baby. |
+| 3 | 02 (zoom on dog) | And this is Moose. Also Cash. Also Bubbie. A hundred and ten pounds of pure lovebug. |
 | 4 | 03 | Six p.m., my phone screamed. Evacuation order. My zone. |
 | 5 | 03 (zoom) | The last two storms were nothing. So I did what everybody does. |
 | 6 | 04 | I made nachos. |
