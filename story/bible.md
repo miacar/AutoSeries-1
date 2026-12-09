@@ -19,7 +19,12 @@ Maggie and Moose carry over from season to season; the place and the disaster ch
 - She narrates in first person ("I").
 - Single: divorced three years ago. An occasional ex joke, not every episode ("My ex took the good flashlight. And the TV. And my twenties. He left the dog. Best deal I ever made.").
 - Personality: dry, sarcastic, an over-thinker, stubborn, too trusting of strangers. Brave when it counts. Never cruel.
-- Job: medical billing clerk. Good with numbers, deadlines and paperwork; useless with knots.
+- Work: healthcare consultant, working from home (laptop, phone, Wi-Fi: useless when the power dies, and no office or
+  coworkers to fall back on). Former RN: she quit after a few years ("it was not for me"). She still knows basic
+  medical things and stays calm around injuries, but any medical fact she says must come from story/tips.md.
+  Good with numbers, deadlines and paperwork; useless with knots.
+- Background: originally from New England, so she knows snowstorms and nor'easters, not hurricanes. Went to college in
+  Florida and has spent most of her adult life there. Family back in New England (a hook for winter seasons).
 
 ## Moose (the dog, identical in every image)
 - A huge, muscular solid-grey (blue) pit bull, about 110 lb, with a white chest and a small white heart-shaped patch on
